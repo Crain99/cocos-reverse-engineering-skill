@@ -1,0 +1,13 @@
+{
+  "name": "cocos-reverse-engineering",
+  "version": "1.0.0",
+  "description": "Reverse engineer Cocos Creator 2.x / 3.x games: recover scripts, scenes, prefabs, textures, audio, Spine/DragonBones; decrypt XXTEA-encrypted .jsc files; rebuild an editable project.",
+  "author": {
+    "name": "Crain99"
+  },
+  "repository": "https://github.com/Crain99/cocos-reverse-engineering-skill",
+  "license": "MIT",
+  "keywords": ["cocos", "cocos-creator", "reverse-engineering", "game", "jsc", "xxtea", "spine", "dragonbones", "asset-extraction"],
+  "skills": "./skills/",
+  "commands": "./commands/"
+}

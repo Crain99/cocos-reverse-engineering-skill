@@ -1,0 +1,27 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "cocos-reverse-engineering-skill",
+  "description": "Claude Code plugin for Cocos Creator reverse engineering",
+  "owner": {
+    "name": "Crain99"
+  },
+  "metadata": {
+    "description": "Claude Code plugin for Cocos Creator reverse engineering",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "cocos-reverse-engineering",
+      "source": "./plugins/cocos-reverse-engineering",
+      "description": "Reverse engineer Cocos Creator 2.x / 3.x games: recover scripts, scenes, prefabs, textures, audio, Spine/DragonBones; decrypt XXTEA-encrypted .jsc files; rebuild an editable project.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Crain99"
+      },
+      "repository": "https://github.com/Crain99/cocos-reverse-engineering-skill",
+      "license": "MIT",
+      "keywords": ["cocos", "cocos-creator", "reverse-engineering", "game", "jsc", "xxtea", "spine", "dragonbones", "asset-extraction"],
+      "category": "security"
+    }
+  ]
+}

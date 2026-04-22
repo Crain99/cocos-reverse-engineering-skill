@@ -1,5 +1,7 @@
 # Cocos Creator Reverse Engineering — Claude Code skill
 
+English · [简体中文](README.zh-CN.md)
+
 A Claude Code plugin that reverse-engineers **Cocos Creator 2.x and 3.x** game builds — detects the engine version, decrypts XXTEA-encrypted `.jsc` scripts, rebuilds the asset graph (scenes, prefabs, sprite frames, audio, animations, Spine, DragonBones, materials, meshes), and emits an editable Cocos Creator project.
 
 Built on top of [`cc-reverse`](https://github.com/Crain99/cc-reverse), a Node.js CLI for the same job.
